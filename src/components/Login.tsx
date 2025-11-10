@@ -35,7 +35,7 @@ export function Login({ onToggleMode }: LoginProps) {
             <LogIn className="w-6 h-6 text-white" />
           </div>
         </div>
-        <h2 className="text-3xl font-bold text-center text-gray-800 mb-2">Welcome Back</h2>
+        <h2 className="text-3xl font-bold text-center text-gray-800 mb-2">Welcome To ShopSmart</h2>
         <p className="text-center text-gray-600 mb-8">Sign in to your account</p>
 
         <form onSubmit={handleSubmit} className="space-y-6">
